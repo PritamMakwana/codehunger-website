@@ -1,0 +1,13 @@
+1. create a folder htdocs - swan
+2. open the folder, open the command
+3. git init
+4. git remote add origin https://github.com/codehunger-team/swan-admin.git
+5. git pull origin master
+
+6 step before
+need bootstrap\cache folder create
+.env file set
+.env in db name related db create
+
+6. composer create-project
+7. php artisan migrate --seed

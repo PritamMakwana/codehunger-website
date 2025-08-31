@@ -1,0 +1,115 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The Laravel Framework.",
+    "keywords": [
+        "framework",
+        "laravel"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "ext-gd": "*",
+        "artesaos/seotools": "^1.2",
+        "barryvdh/laravel-dompdf": "^3.1",
+        "dompdf/dompdf": "^3.0",
+        "guzzlehttp/guzzle": "^7.9",
+        "guzzlehttp/psr7": "^2.5",
+        "laravel/framework": "^11.0",
+        "laravel/tinker": "^2.5",
+        "laravel/ui": "^4.2",
+        "maatwebsite/excel": "^3.1",
+        "mews/purifier": "^3.3",
+        "milon/barcode": "^11.0",
+        "norkunas/youtube-dl-php": "dev-master",
+        "nwidart/laravel-modules": "^8.0",
+        "simplesoftwareio/simple-qrcode": "^4.2",
+        "spatie/laravel-pdf": "^1.5",
+        "yajra/laravel-datatables-oracle": "^11.1"
+    },
+    "require-dev": {
+        "spatie/laravel-ignition": "^2.0",
+        "fakerphp/faker": "^1.9.1",
+        "imanghafoori/laravel-microscope": "^1.0",
+        "mockery/mockery": "^1.4.2",
+        "nunomaduro/collision": "^8.1",
+        "phpunit/phpunit": "^10.0"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "platform": {
+            "php": "8.2"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/",
+            "Modules\\": "Modules/",
+            "CodeHunger\\Admin\\Theme\\": "packages/CodeHunger/Admin/Theme/src",
+            "CodeHunger\\Admin\\Dashboard\\": "packages/CodeHunger/Admin/Dashboard/src",
+            "CodeHunger\\Admin\\Product\\": "packages/CodeHunger/Admin/Product/src",
+            "CodeHunger\\Admin\\Roles\\": "packages/CodeHunger/Admin/Roles/src",
+            "CodeHunger\\Admin\\Admins\\": "packages/CodeHunger/Admin/Admins/src",
+            "CodeHunger\\Admin\\Users\\": "packages/CodeHunger/Admin/Users/src",
+            "CodeHunger\\Admin\\Plans\\": "packages/CodeHunger/Admin/Plans/src",
+            "CodeHunger\\Admin\\Blog\\": "packages/CodeHunger/Admin/Blog/src",
+            "CodeHunger\\Frontend\\FreeTools\\RobotsTxt\\": "packages/CodeHunger/Frontend/FreeTools/RobotsTxt/src",
+            "CodeHunger\\Frontend\\FreeTools\\QrCodeGenerator\\": "packages/CodeHunger/Frontend/FreeTools/QrCodeGenerator/src/",
+            "CodeHunger\\Frontend\\FreeTools\\UpiGenerator\\": "packages/CodeHunger/Frontend/FreeTools/UpiGenerator/src/",
+            "CodeHunger\\Frontend\\FreeTools\\GstCalculator\\": "packages/CodeHunger/Frontend/FreeTools/GstCalculator/src/",
+            "CodeHunger\\Frontend\\FreeTools\\BarcodeGenerator\\": "packages/CodeHunger/Frontend/FreeTools/BarcodeGenerator/src/",
+            "CodeHunger\\Frontend\\FreeTools\\PaypalFeeCalculator\\": "packages/CodeHunger/Frontend/FreeTools/PaypalFeeCalculator/src/",
+            "CodeHunger\\Frontend\\FreeTools\\UpworkCalculator\\": "packages/CodeHunger/Frontend/FreeTools/UpworkCalculator/src/",
+            "CodeHunger\\Frontend\\FreeTools\\StripeCalculator\\": "packages/CodeHunger/Frontend/FreeTools/StripeCalculator/src/",
+            "CodeHunger\\Frontend\\FreeTools\\InvoiceGenerator\\": "packages/CodeHunger/Frontend/FreeTools/InvoiceGenerator/src/",
+            "CodeHunger\\Frontend\\FreeTools\\YoutubeVideoSeo\\": "packages/CodeHunger/Frontend/FreeTools/YoutubeVideoSeo/src/",
+            "CodeHunger\\Frontend\\FreeTools\\PhpOnlineCompiler\\": "packages/CodeHunger/Frontend/FreeTools/PhpOnlineCompiler/src/",
+            "CodeHunger\\Frontend\\FreeTools\\CssOnlineCompiler\\": "packages/CodeHunger/Frontend/FreeTools/CssOnlineCompiler/src/",
+            "CodeHunger\\Frontend\\FreeTools\\JavaScriptOnlineCompiler\\": "packages/CodeHunger/Frontend/FreeTools/JavaScriptOnlineCompiler/src/",
+            "CodeHunger\\Frontend\\FreeTools\\IncomeTaxCalculator\\": "packages/CodeHunger/Frontend/FreeTools/IncomeTaxCalculator/src/",
+            "CodeHunger\\Frontend\\FreeTools\\BulkTools\\": "packages/CodeHunger/Frontend/FreeTools/BulkTools/src/",
+            "CodeHunger\\Frontend\\Blogs\\": "packages/CodeHunger/Frontend/Blogs/src/",
+            "CodeHunger\\Admin\\ProductEnquiry\\": "packages/CodeHunger/Admin/ProductEnquiry/src",
+            "CodeHunger\\Admin\\PlanEnquiry\\": "packages/CodeHunger/Admin/PlanEnquiry/src",
+
+            "CodeHunger\\Frontend\\FreeTools\\AITools\\": "packages/CodeHunger/Frontend/FreeTools/AITools/src",
+            "CodeHunger\\Frontend\\FreeTools\\ImageTools\\": "packages/CodeHunger/Frontend/FreeTools/ImageTools/src",
+            "CodeHunger\\Frontend\\FreeTools\\PDFTools\\": "packages/CodeHunger/Frontend/FreeTools/PDFTools/src",
+            "CodeHunger\\Frontend\\FreeTools\\WritingTools\\": "packages/CodeHunger/Frontend/FreeTools/WritingTools/src",
+            "CodeHunger\\Frontend\\FreeTools\\ColorTools\\": "packages/CodeHunger/Frontend/FreeTools/ColorTools/src",
+            "CodeHunger\\Frontend\\FreeTools\\WebsiteAudit\\": "packages/CodeHunger/Frontend/FreeTools/WebsiteAudit/src",
+            "CodeHunger\\Frontend\\FreeTools\\TextTools\\": "packages/CodeHunger/Frontend/FreeTools/TextTools/src"
+        },
+        "files": [
+            "app/Http/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ]
+    }
+}
